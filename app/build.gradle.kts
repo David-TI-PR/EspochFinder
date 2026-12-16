@@ -15,8 +15,8 @@ android {
         // Acuerdo O-04 / RNF-01: compatibilidad minima Android 9.0 (API 28)
         minSdk = 28
         targetSdk = 36
-        versionCode = 2
-        versionName = "1.1.0"
+        versionCode = 3
+        versionName = "1.2.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

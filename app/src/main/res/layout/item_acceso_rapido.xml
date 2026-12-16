@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Tarjeta de acceso rapido de la pantalla de Inicio (Aulas / Laboratorios). -->
+<!-- Tarjeta de acceso rapido de la pantalla de Inicio (Aulas / Laboratorios / Otros). -->
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

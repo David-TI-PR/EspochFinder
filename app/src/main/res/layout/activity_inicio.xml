@@ -145,6 +145,13 @@
                     android:layout_weight="1" />
             </LinearLayout>
 
+            <include
+                android:id="@+id/accesoOtros"
+                layout="@layout/item_acceso_rapido"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espacio_m" />
+
             <Space
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
@@ -158,7 +165,7 @@
                 android:gravity="center"
                 android:textAppearance="?attr/textAppearanceBodySmall"
                 android:textColor="?attr/colorOnSurfaceVariant"
-                tools:text="ESPOCH · FIE · Versión 1.1.0" />
+                tools:text="ESPOCH · FIE · Versión 1.2.0" />
         </LinearLayout>
     </LinearLayout>
 </ScrollView>

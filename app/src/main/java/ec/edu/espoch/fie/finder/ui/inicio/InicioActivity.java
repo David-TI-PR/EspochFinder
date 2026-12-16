@@ -44,14 +44,19 @@ public class InicioActivity extends AppCompatActivity {
 
         View accesoAulas = findViewById(R.id.accesoAulas);
         View accesoLabs = findViewById(R.id.accesoLaboratorios);
+        View accesoOtros = findViewById(R.id.accesoOtros);
         configurarAcceso(accesoAulas, R.drawable.ic_aula, R.string.inicio_aulas, TipoEspacio.AULA);
         configurarAcceso(accesoLabs, R.drawable.ic_laboratorio, R.string.inicio_laboratorios,
                 TipoEspacio.LABORATORIO);
+        configurarAcceso(accesoOtros, R.drawable.ic_otro, R.string.inicio_otros, TipoEspacio.OTRO);
 
         TextView tvVersion = findViewById(R.id.tvVersion);
         tvVersion.setText(getString(R.string.inicio_version, obtenerVersion()));
 
-        cargarTotales(accesoAulas, accesoLabs);
+        cargarTotal();
+        cargarCantidad(accesoAulas, TipoEspacio.AULA);
+        cargarCantidad(accesoLabs, TipoEspacio.LABORATORIO);
+        cargarCantidad(accesoOtros, TipoEspacio.OTRO);
     }
 
     private void configurarAcceso(View tarjeta, @DrawableRes int icono, @StringRes int titulo,
@@ -62,20 +67,19 @@ public class InicioActivity extends AppCompatActivity {
         tarjeta.setOnClickListener(v -> abrirLista(tipo));
     }
 
-    private void cargarTotales(View accesoAulas, View accesoLabs) {
+    private void cargarTotal() {
         Chip chipTotal = findViewById(R.id.chipTotal);
         repositorio.contar(null, total -> {
             if (isDestroyed()) return;
             chipTotal.setText(getResources().getQuantityString(
                     R.plurals.inicio_total_espacios, total, total));
         });
-        repositorio.contar(TipoEspacio.AULA, total -> {
+    }
+
+    private void cargarCantidad(View tarjeta, TipoEspacio tipo) {
+        repositorio.contar(tipo, total -> {
             if (isDestroyed()) return;
-            ((TextView) accesoAulas.findViewById(R.id.tvCantidad)).setText(String.valueOf(total));
-        });
-        repositorio.contar(TipoEspacio.LABORATORIO, total -> {
-            if (isDestroyed()) return;
-            ((TextView) accesoLabs.findViewById(R.id.tvCantidad)).setText(String.valueOf(total));
+            ((TextView) tarjeta.findViewById(R.id.tvCantidad)).setText(String.valueOf(total));
         });
     }
 
