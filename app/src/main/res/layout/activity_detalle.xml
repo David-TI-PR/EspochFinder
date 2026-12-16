@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla de Detalle del espacio con boton "Ver ruta" (LP-04, LP-08, LP-09). -->
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.detalle.DetalleActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            style="@style/Widget.EspochFinder.Toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/detalle_titulo" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollDetalle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+
+        <LinearLayout
+            android:id="@+id/contenido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/espacio_m"
+            android:paddingTop="@dimen/espacio_s"
+            android:paddingBottom="@dimen/espacio_m"
+            android:visibility="invisible"
+            tools:visibility="visible">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTipo"
+                style="@style/Widget.Material3.Chip.Assist"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                app:chipIconTint="?attr/colorPrimary"
+                tools:chipIcon="@drawable/ic_laboratorio"
+                tools:text="Laboratorio" />
+
+            <TextView
+                android:id="@+id/tvNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espacio_s"
+                android:accessibilityHeading="true"
+                android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                android:textStyle="bold"
+                tools:text="Lab. - ECB Informático 17" />
+
+            <!-- Ubicacion -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.EspochFinder.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espacio_l">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/espacio_xs"
+                        android:text="@string/detalle_ubicacion"
+                        android:textAppearance="@style/TextAppearance.EspochFinder.Seccion" />
+
+                    <include
+                        android:id="@+id/filaBloque"
+                        layout="@layout/fila_dato" />
+
+                    <include
+                        android:id="@+id/filaPiso"
+                        layout="@layout/fila_dato" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Caracteristicas -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.EspochFinder.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espacio_m">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/espacio_xs"
+                        android:text="@string/detalle_caracteristicas"
+                        android:textAppearance="@style/TextAppearance.EspochFinder.Seccion" />
+
+                    <include
+                        android:id="@+id/filaFuncion"
+                        layout="@layout/fila_dato" />
+
+                    <include
+                        android:id="@+id/filaCapacidad"
+                        layout="@layout/fila_dato" />
+
+                    <include
+                        android:id="@+id/filaProyector"
+                        layout="@layout/fila_dato" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Aviso: coordenadas pendientes (acta RT-01) -->
+            <TextView
+                android:id="@+id/tvSinCoordenadas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espacio_m"
+                android:drawablePadding="@dimen/espacio_s"
+                android:text="@string/detalle_sin_coordenadas"
+                android:textAppearance="?attr/textAppearanceBodyMedium"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_ubicacion"
+                app:drawableTint="?attr/colorOnSurfaceVariant"
+                tools:visibility="visible" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Barra inferior con el boton principal -->
+    <FrameLayout
+        android:id="@+id/barraInferior"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="?attr/colorSurfaceContainer"
+        android:padding="@dimen/espacio_m">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnVerRuta"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/alto_boton"
+            android:enabled="false"
+            android:text="@string/detalle_ver_ruta"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            app:icon="@drawable/ic_caminar"
+            app:iconGravity="textStart" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

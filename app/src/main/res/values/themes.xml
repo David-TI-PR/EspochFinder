@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tema base Material 3 con la paleta ESPOCH (claro/oscuro segun el sistema). -->
+    <style name="Base.Theme.EspochFinder" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/marca_primario</item>
+        <item name="colorOnPrimary">@color/marca_sobre_primario</item>
+        <item name="colorPrimaryContainer">@color/marca_contenedor_primario</item>
+        <item name="colorOnPrimaryContainer">@color/marca_sobre_contenedor_primario</item>
+        <item name="colorSecondary">@color/marca_secundario</item>
+        <item name="colorOnSecondary">@color/marca_sobre_secundario</item>
+        <item name="colorSecondaryContainer">@color/marca_contenedor_secundario</item>
+        <item name="colorOnSecondaryContainer">@color/marca_sobre_contenedor_secundario</item>
+        <item name="colorTertiary">@color/marca_terciario</item>
+        <item name="colorOnTertiary">@color/marca_sobre_terciario</item>
+        <item name="colorTertiaryContainer">@color/marca_contenedor_terciario</item>
+        <item name="colorOnTertiaryContainer">@color/marca_sobre_contenedor_terciario</item>
+        <item name="android:colorBackground">@color/marca_fondo</item>
+        <item name="colorOnBackground">@color/marca_sobre_fondo</item>
+        <item name="colorSurface">@color/marca_superficie</item>
+        <item name="colorOnSurface">@color/marca_sobre_superficie</item>
+        <item name="colorSurfaceVariant">@color/marca_variante_superficie</item>
+        <item name="colorOnSurfaceVariant">@color/marca_sobre_variante_superficie</item>
+        <item name="colorSurfaceContainer">@color/marca_contenedor_superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/marca_contenedor_superficie_alto</item>
+        <item name="colorOutline">@color/marca_contorno</item>
+        <item name="colorOutlineVariant">@color/marca_contorno_variante</item>
+        <item name="colorError">@color/marca_error</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.EspochFinder" parent="Base.Theme.EspochFinder" />
+
+    <!-- Barra superior de las pantallas Lista y Detalle -->
+    <style name="Widget.EspochFinder.Toolbar" parent="Widget.Material3.Toolbar.Surface">
+        <item name="navigationIcon">@drawable/ic_atras</item>
+        <item name="navigationContentDescription">@string/cd_volver</item>
+        <item name="titleTextAppearance">?attr/textAppearanceTitleLarge</item>
+    </style>
+
+    <!-- Tarjeta de contenido -->
+    <style name="Widget.EspochFinder.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardCornerRadius">@dimen/radio_tarjeta</item>
+        <item name="contentPadding">@dimen/espacio_m</item>
+    </style>
+
+    <!-- Encabezado de seccion -->
+    <style name="TextAppearance.EspochFinder.Seccion" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">?attr/colorPrimary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+    </style>
+</resources>

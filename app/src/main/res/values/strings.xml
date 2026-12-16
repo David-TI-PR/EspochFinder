@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">ESPOCH Finder</string>
+
+    <!-- Inicio -->
+    <string name="inicio_lema">Encuentra aulas y laboratorios de la FIE</string>
+    <string name="inicio_facultad">Facultad de Informática y Electrónica</string>
+    <string name="inicio_descripcion">Consulta el catálogo de espacios sin internet y abre la ruta a pie en Google Maps con un solo toque.</string>
+    <string name="inicio_explorar">Explorar catálogo</string>
+    <string name="inicio_accesos">Accesos rápidos</string>
+    <plurals name="inicio_total_espacios">
+        <item quantity="one">%d espacio disponible sin conexión</item>
+        <item quantity="many">%d espacios disponibles sin conexión</item>
+        <item quantity="other">%d espacios disponibles sin conexión</item>
+    </plurals>
+    <string name="inicio_cargando">Cargando catálogo…</string>
+    <string name="inicio_aulas">Aulas</string>
+    <string name="inicio_laboratorios">Laboratorios</string>
+    <string name="inicio_version">ESPOCH · FIE · Versión %1$s</string>
+
+    <!-- Lista -->
+    <string name="lista_titulo">Catálogo de espacios</string>
+    <string name="lista_buscar">Buscar por nombre, bloque o piso</string>
+    <string name="lista_bloque">Bloque o edificio</string>
+    <string name="lista_todos_bloques">Todos los bloques</string>
+    <string name="lista_filtro_todos">Todos</string>
+    <string name="lista_filtro_aulas">Aulas</string>
+    <string name="lista_filtro_laboratorios">Laboratorios</string>
+    <string name="lista_filtro_otros">Otros</string>
+    <plurals name="lista_resultados">
+        <item quantity="one">%d resultado</item>
+        <item quantity="many">%d resultados</item>
+        <item quantity="other">%d resultados</item>
+    </plurals>
+    <string name="lista_vacio_titulo">Sin coincidencias</string>
+    <string name="lista_vacio_mensaje">No existe ningún espacio con esos filtros. Revisa el texto o elige otro bloque o categoría.</string>
+    <string name="lista_limpiar_filtros">Limpiar filtros</string>
+    <string name="lista_subtitulo_item">%1$s · %2$s</string>
+
+    <!-- Detalle -->
+    <string name="detalle_titulo">Detalle del espacio</string>
+    <string name="detalle_ubicacion">Ubicación</string>
+    <string name="detalle_caracteristicas">Características</string>
+    <string name="detalle_bloque">Bloque o edificio</string>
+    <string name="detalle_piso">Piso</string>
+    <string name="detalle_funcion">Función</string>
+    <string name="detalle_capacidad">Capacidad</string>
+    <string name="detalle_proyector">Proyector</string>
+    <plurals name="detalle_capacidad_valor">
+        <item quantity="one">%d persona</item>
+        <item quantity="many">%d personas</item>
+        <item quantity="other">%d personas</item>
+    </plurals>
+    <string name="detalle_si">Sí</string>
+    <string name="detalle_no">No</string>
+    <string name="detalle_ver_ruta">Ver ruta</string>
+    <string name="detalle_sin_coordenadas">Las coordenadas de este espacio están pendientes de validación en campo. La ruta estará disponible en la próxima versión.</string>
+    <string name="detalle_no_encontrado">No se encontró el espacio solicitado.</string>
+
+    <!-- Dialogos de ruta -->
+    <string name="dialogo_sin_red_titulo">Sin conexión a internet</string>
+    <string name="dialogo_sin_red_mensaje">La información del espacio está disponible sin conexión, pero Google Maps necesita datos móviles o Wi-Fi para calcular la ruta. Activa tu conexión e inténtalo de nuevo.</string>
+    <string name="dialogo_sin_red_ajustes">Abrir ajustes</string>
+    <string name="dialogo_entendido">Entendido</string>
+    <string name="dialogo_sin_maps_titulo">Google Maps no está instalado</string>
+    <string name="dialogo_sin_maps_mensaje">Puedes instalar Google Maps desde Play Store o abrir la ruta a pie en el navegador.</string>
+    <string name="dialogo_abrir_navegador">Abrir en navegador</string>
+    <string name="dialogo_cancelar">Cancelar</string>
+    <string name="error_sin_navegador">No hay ninguna aplicación disponible para abrir la ruta.</string>
+
+    <!-- Tipos -->
+    <string name="tipo_aula">Aula</string>
+    <string name="tipo_laboratorio">Laboratorio</string>
+    <string name="tipo_otro">Otro</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_logo">Logotipo de la ESPOCH</string>
+    <string name="cd_volver">Volver</string>
+</resources>

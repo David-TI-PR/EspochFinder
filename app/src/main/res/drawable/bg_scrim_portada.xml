@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Degradado oscuro inferior sobre la foto de portada para que el texto blanco sea legible. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/scrim_fin"
+        android:startColor="@color/scrim_inicio" />
+</shape>

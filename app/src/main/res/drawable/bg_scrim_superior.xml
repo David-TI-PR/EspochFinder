@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Franja oscura superior para que los iconos de la barra de estado se lean sobre la foto. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/scrim_inicio"
+        android:startColor="@color/scrim_superior" />
+</shape>

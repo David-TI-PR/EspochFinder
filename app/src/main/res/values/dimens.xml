@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="espacio_xs">4dp</dimen>
+    <dimen name="espacio_s">8dp</dimen>
+    <dimen name="espacio_m">16dp</dimen>
+    <dimen name="espacio_l">24dp</dimen>
+    <dimen name="espacio_xl">32dp</dimen>
+
+    <dimen name="radio_tarjeta">16dp</dimen>
+    <dimen name="alto_portada">300dp</dimen>
+    <dimen name="alto_scrim_superior">96dp</dimen>
+    <dimen name="tamano_logo">72dp</dimen>
+    <dimen name="tamano_icono_item">40dp</dimen>
+    <dimen name="tamano_icono">24dp</dimen>
+    <dimen name="tamano_icono_vacio">72dp</dimen>
+    <dimen name="alto_boton">56dp</dimen>
+</resources>

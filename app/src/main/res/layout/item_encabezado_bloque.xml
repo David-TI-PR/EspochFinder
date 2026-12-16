@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Encabezado de grupo por bloque o edificio en la lista clasificada. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tvBloque"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:accessibilityHeading="true"
+    android:drawablePadding="@dimen/espacio_s"
+    android:gravity="center_vertical"
+    android:paddingTop="@dimen/espacio_l"
+    android:paddingBottom="@dimen/espacio_s"
+    android:textAppearance="@style/TextAppearance.EspochFinder.Seccion"
+    tools:text="Edificio de Ciencias" />

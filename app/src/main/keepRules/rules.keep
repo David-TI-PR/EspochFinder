@@ -1,0 +1,6 @@
+# Reglas R8 de ESPOCH Finder.
+# La app no usa reflexion, serializacion ni WebView: las reglas por defecto de AGP
+# son suficientes. Se conservan los numeros de linea para leer trazas de errores
+# reportadas durante las pruebas de campo (PF-01 a PF-14).
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile

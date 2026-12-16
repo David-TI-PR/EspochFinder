@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta institucional ESPOCH (modo oscuro). -->
+<resources>
+    <color name="marca_primario">#FFB3B1</color>
+    <color name="marca_sobre_primario">#680013</color>
+    <color name="marca_contenedor_primario">#91001E</color>
+    <color name="marca_sobre_contenedor_primario">#FFDAD9</color>
+    <color name="marca_secundario">#A9C7FF</color>
+    <color name="marca_sobre_secundario">#0B305F</color>
+    <color name="marca_contenedor_secundario">#284777</color>
+    <color name="marca_sobre_contenedor_secundario">#D6E3FF</color>
+    <color name="marca_terciario">#96D58E</color>
+    <color name="marca_sobre_terciario">#003909</color>
+    <color name="marca_contenedor_terciario">#145219</color>
+    <color name="marca_sobre_contenedor_terciario">#B1F2A8</color>
+    <color name="marca_fondo">#201A1A</color>
+    <color name="marca_sobre_fondo">#ECE0DF</color>
+    <color name="marca_superficie">#181212</color>
+    <color name="marca_sobre_superficie">#ECE0DF</color>
+    <color name="marca_variante_superficie">#534342</color>
+    <color name="marca_sobre_variante_superficie">#D8C2C0</color>
+    <color name="marca_contenedor_superficie">#251E1E</color>
+    <color name="marca_contenedor_superficie_alto">#302828</color>
+    <color name="marca_contorno">#A08C8B</color>
+    <color name="marca_contorno_variante">#534342</color>
+    <color name="marca_error">#FFB4AB</color>
+</resources>

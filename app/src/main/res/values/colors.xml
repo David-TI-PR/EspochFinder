@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta institucional ESPOCH (modo claro). La version oscura esta en values-night. -->
+<resources>
+    <color name="marca_primario">#A50E28</color>
+    <color name="marca_sobre_primario">#FFFFFF</color>
+    <color name="marca_contenedor_primario">#FFDAD9</color>
+    <color name="marca_sobre_contenedor_primario">#410007</color>
+    <color name="marca_secundario">#2B4C7E</color>
+    <color name="marca_sobre_secundario">#FFFFFF</color>
+    <color name="marca_contenedor_secundario">#D6E3FF</color>
+    <color name="marca_sobre_contenedor_secundario">#001B3E</color>
+    <color name="marca_terciario">#2E6A2F</color>
+    <color name="marca_sobre_terciario">#FFFFFF</color>
+    <color name="marca_contenedor_terciario">#B1F2A8</color>
+    <color name="marca_sobre_contenedor_terciario">#002204</color>
+    <color name="marca_fondo">#FFFBFF</color>
+    <color name="marca_sobre_fondo">#201A1A</color>
+    <color name="marca_superficie">#FFFBFF</color>
+    <color name="marca_sobre_superficie">#201A1A</color>
+    <color name="marca_variante_superficie">#F4DDDC</color>
+    <color name="marca_sobre_variante_superficie">#534342</color>
+    <color name="marca_contenedor_superficie">#FAEEED</color>
+    <color name="marca_contenedor_superficie_alto">#F4E6E5</color>
+    <color name="marca_contorno">#857372</color>
+    <color name="marca_contorno_variante">#D8C2C0</color>
+    <color name="marca_error">#BA1A1A</color>
+
+    <!-- Fijos en ambos modos (texto sobre la foto de portada) -->
+    <color name="blanco">#FFFFFF</color>
+    <color name="blanco_80">#CCFFFFFF</color>
+    <color name="scrim_superior">#8C000000</color>
+    <color name="scrim_inicio">#00000000</color>
+    <color name="scrim_fin">#D9000000</color>
+</resources>
