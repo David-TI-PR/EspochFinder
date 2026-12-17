@@ -2,8 +2,6 @@
 
 Aplicación Android nativa para ubicar aulas y laboratorios de la Facultad de Informática y Electrónica (FIE) de la ESPOCH. Consulta el catálogo sin internet desde una base SQLite local y abre la ruta a pie en Google Maps.
 
-Proyecto de la asignatura Gestión de Proyectos TI – Grupo 10 (David Tenelema, Diego Santana, Dennys Tipan).
-
 Versión actual: 1.2.0.
 
 ## Catálogo
