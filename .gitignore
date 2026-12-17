@@ -18,3 +18,7 @@ local.properties
 *.apk
 *.aab
 /Proyecto APK/
+
+# Documento del proyecto (contiene datos personales; no se publica)
+/docs/Proyecto_ESPOCH_Finder_Grupo10_*.docx
+/docs/Proyecto_ESPOCH_Finder_Grupo10_*.pdf
