@@ -1,11 +1,9 @@
 package ec.edu.espoch.fie.finder.ui.detalle;
 
-import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
-import android.provider.Settings;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -142,7 +140,6 @@ public class DetalleActivity extends AppCompatActivity {
                 .setTitle(R.string.dialogo_sin_red_titulo)
                 .setMessage(R.string.dialogo_sin_red_mensaje)
                 .setPositiveButton(R.string.dialogo_entendido, null)
-                .setNeutralButton(R.string.dialogo_sin_red_ajustes, (d, w) -> abrirAjustesRed())
                 .show();
     }
 
@@ -169,13 +166,5 @@ public class DetalleActivity extends AppCompatActivity {
                     androidx.appcompat.R.attr.colorPrimary));
         }
         return icono;
-    }
-
-    private void abrirAjustesRed() {
-        try {
-            startActivity(new Intent(Settings.ACTION_WIRELESS_SETTINGS));
-        } catch (ActivityNotFoundException e) {
-            startActivity(new Intent(Settings.ACTION_SETTINGS));
-        }
     }
 }

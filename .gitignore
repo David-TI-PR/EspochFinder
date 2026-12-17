@@ -22,3 +22,11 @@ local.properties
 # Documento del proyecto (contiene datos personales; no se publica)
 /docs/Proyecto_ESPOCH_Finder_Grupo10_*.docx
 /docs/Proyecto_ESPOCH_Finder_Grupo10_*.pdf
+
+# Salida de Android Studio y claves de firma
+/app/release/
+*.jks
+*.keystore
+
+# APK firmado de entrega: este si se publica
+!/apk/*.apk
